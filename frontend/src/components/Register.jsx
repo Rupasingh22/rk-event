@@ -72,8 +72,8 @@ function Register() {
       <div className="absolute top-20 left-20 w-72 h-72 bg-cyan-500/20 blur-[120px] rounded-full" />
       <div className="absolute bottom-20 right-20 w-72 h-72 bg-cyan-500/20 blur-[120px] rounded-full" />
 
-      <div className="relative z-10 min-h-screen flex items-center justify-center p-6">
-        <div className="w-full max-w-6xl grid lg:grid-cols-2 overflow-hidden rounded-[40px] border border-white/10 bg-white/5 backdrop-blur-xl">
+      <div className="relative z-10 min-h-screen flex items-center justify-center p-4 sm:p-6">
+        <div className="w-full max-w-6xl grid lg:grid-cols-2 overflow-hidden rounded-3xl sm:rounded-[40px] border border-white/10 bg-white/5 backdrop-blur-xl">
           
           {/* Left Side */}
           <div className="hidden lg:flex flex-col justify-center p-12 border-r border-white/10">
@@ -94,8 +94,8 @@ function Register() {
           </div>
 
           {/* Register Form */}
-          <div className="p-8 md:p-12">
-            <h2 className="text-white text-4xl font-bold">
+          <div className="p-6 sm:p-8 md:p-12">
+            <h2 className="text-white text-3xl sm:text-4xl font-bold">
               Create Account
             </h2>
 

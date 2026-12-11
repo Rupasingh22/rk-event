@@ -61,7 +61,7 @@ const ReceptionParty = () => {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative h-screen overflow-hidden">
+      <section className="relative min-h-screen md:h-screen flex items-center justify-center overflow-hidden py-16 md:py-0">
         <img
           src={receptionHero}
           alt="Reception Party"
@@ -70,13 +70,13 @@ const ReceptionParty = () => {
 
         <div className="absolute inset-0 bg-black/65"></div>
 
-        <div className="relative z-10 flex items-center justify-center h-full text-center px-6">
+        <div className="relative z-10 flex items-center justify-center h-full text-center px-4 sm:px-6">
           <div>
             <motion.p
               initial={{ opacity: 0, y: -30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="uppercase tracking-[6px] text-yellow-400"
+              className="uppercase tracking-[3px] sm:tracking-[6px] text-yellow-400"
             >
               Reception Celebration
             </motion.p>
@@ -85,7 +85,7 @@ const ReceptionParty = () => {
               initial={{ opacity: 0, y: 60 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
-              className="text-5xl md:text-7xl font-bold text-white mt-6"
+              className="text-3xl sm:text-5xl md:text-7xl font-bold text-white mt-6"
             >
               Celebrate Your
               <br />
@@ -96,7 +96,7 @@ const ReceptionParty = () => {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.5 }}
-              className="text-gray-300 mt-6 max-w-2xl mx-auto text-lg"
+              className="text-gray-300 mt-6 max-w-2xl mx-auto text-base sm:text-lg"
             >
               Create unforgettable memories with elegant décor, luxurious
               dining, live entertainment and exceptional hospitality for your
@@ -107,7 +107,7 @@ const ReceptionParty = () => {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.8 }}
-              className="flex flex-col md:flex-row justify-center gap-4 mt-10"
+              className="flex flex-col sm:flex-row justify-center items-center gap-4 mt-10"
             >
               <Link to="/book-event">
                 <button className="bg-yellow-500 hover:bg-yellow-600 transition px-8 py-4 rounded-full text-white font-semibold">
@@ -124,19 +124,19 @@ const ReceptionParty = () => {
       </section>
 
       {/* Features */}
-      <section className="bg-[#0a0a0a] py-24 px-6 md:px-16">
-        <div className="text-center mb-16">
-          <p className="uppercase tracking-[5px] text-yellow-400">
+      <section className="bg-[#0a0a0a] py-16 md:py-24 px-4 sm:px-6 md:px-16">
+        <div className="text-center mb-12 md:mb-16">
+          <p className="uppercase tracking-[3px] sm:tracking-[5px] text-yellow-400">
             Why Choose Us
           </p>
 
-          <h2 className="text-4xl md:text-5xl font-bold text-white mt-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-4">
             Reception Event
             <span className="text-yellow-500"> Highlights</span>
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
           {features.map((item, index) => (
             <motion.div
               key={index}
@@ -158,13 +158,13 @@ const ReceptionParty = () => {
       </section>
 
       {/* Packages */}
-      <section className="bg-black py-24 px-6 md:px-16">
-        <div className="text-center mb-16">
-          <p className="uppercase tracking-[5px] text-yellow-400">
+      <section className="bg-black py-16 md:py-24 px-4 sm:px-6 md:px-16">
+        <div className="text-center mb-12 md:mb-16">
+          <p className="uppercase tracking-[3px] sm:tracking-[5px] text-yellow-400">
             Reception Packages
           </p>
 
-          <h2 className="text-4xl md:text-5xl font-bold text-white mt-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-4">
             Choose Your Perfect
             <span className="text-yellow-500"> Reception Plan</span>
           </h2>
@@ -175,7 +175,7 @@ const ReceptionParty = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {packages.map((item, index) => (
             <motion.div
               key={index}
@@ -186,8 +186,8 @@ const ReceptionParty = () => {
                 <h3 className="text-white text-xl font-bold">{item.title}</h3>
               </div>
 
-              <div className="p-8">
-                <h4 className="text-5xl font-bold text-white">{item.price}</h4>
+              <div className="p-6 sm:p-8">
+                <h4 className="text-4xl xl:text-5xl font-bold text-white">{item.price}</h4>
 
                 <p className="text-gray-400 mt-6 leading-7">
                   {item.description}
@@ -212,13 +212,13 @@ const ReceptionParty = () => {
       </section>
 
       {/* Gallery */}
-      <section className="bg-[#0a0a0a] py-24 px-6 md:px-16">
-        <div className="text-center mb-16">
-          <p className="uppercase tracking-[5px] text-yellow-400">
+      <section className="bg-[#0a0a0a] py-16 md:py-24 px-4 sm:px-6 md:px-16">
+        <div className="text-center mb-12 md:mb-16">
+          <p className="uppercase tracking-[3px] sm:tracking-[5px] text-yellow-400">
             Reception Moments
           </p>
 
-          <h2 className="text-4xl md:text-5xl font-bold text-white mt-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-4">
             Reception
             <span className="text-yellow-500"> Gallery</span>
           </h2>
@@ -239,7 +239,7 @@ const ReceptionParty = () => {
               <img
                 src={img}
                 alt="Reception Gallery"
-                className="w-full h-[350px] object-cover transition duration-700 group-hover:scale-110"
+                className="w-full h-[260px] sm:h-[350px] object-cover transition duration-700 group-hover:scale-110"
               />
             </motion.div>
           ))}
@@ -247,8 +247,8 @@ const ReceptionParty = () => {
       </section>
 
       {/* CTA */}
-      <section className="bg-yellow-500 py-20 text-center">
-        <h2 className="text-4xl md:text-5xl font-bold text-white">
+      <section className="bg-yellow-500 py-16 md:py-20 px-6 text-center">
+        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white">
           Ready To Host A Grand Reception?
         </h2>
 

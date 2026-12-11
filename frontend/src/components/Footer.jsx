@@ -8,7 +8,7 @@ const Footer = () => {
       <div className="absolute inset-0 bg-[#001f26]/85"></div>
 
       {/* Footer Content */}
-      <div className="relative z-10 px-10 py-16 flex flex-col md:flex-row justify-between max-w-[1600px] mx-auto">
+      <div className="relative z-10 px-6 sm:px-10 py-12 md:py-16 flex flex-col md:flex-row justify-between max-w-[1600px] mx-auto">
         {/* Left Section */}
         <div className="md:w-1/4 space-y-6">
           <h2 className="text-3xl font-bold text-[#00c8c8]">RK EVENT</h2>

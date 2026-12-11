@@ -54,7 +54,7 @@ export default function BookEvent() {
     >
       <div className="w-full max-w-4xl bg-white rounded-2xl shadow-2xl overflow-hidden grid md:grid-cols-2">
         {/* LEFT SIDE INFO */}
-        <div className="bg-pink-500 text-white p-8 flex flex-col justify-center">
+        <div className="bg-pink-500 text-white p-6 sm:p-8 flex flex-col justify-center">
           <h2 className="text-3xl font-bold mb-4">Book Your Event</h2>
 
           <p className="text-gray-200 mb-6">
@@ -72,7 +72,7 @@ export default function BookEvent() {
         </div>
 
         {/* RIGHT SIDE FORM */}
-        <div className="p-8">
+        <div className="p-6 sm:p-8">
           <h3 className="text-2xl font-bold text-[#002b36] mb-6">
             Event Booking Form
           </h3>

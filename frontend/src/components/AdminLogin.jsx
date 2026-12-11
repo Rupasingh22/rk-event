@@ -32,12 +32,12 @@ function AdminLogin() {
   };
 
   return (
-    <div className="min-h-screen bg-black flex justify-center items-center">
+    <div className="min-h-screen bg-black flex justify-center items-center px-4 py-10">
       <form
         onSubmit={handleLogin}
-        className="bg-[#111] p-8 rounded-xl w-96"
+        className="bg-[#111] p-6 sm:p-8 rounded-xl w-full max-w-sm"
       >
-        <h1 className="text-white text-3xl mb-6">
+        <h1 className="text-white text-2xl sm:text-3xl mb-6">
           Admin Login
         </h1>
 

@@ -17,14 +17,14 @@ function Gallery() {
   return (
     <>
 {/* ===== GALLERY HERO GRID ===== */}
-<section className="bg-[#0a0a0a] py-24 px-6 md:px-16">
+<section className="bg-[#0a0a0a] py-16 md:py-24 px-4 sm:px-6 md:px-16">
 
-  <div className="text-center mb-16">
-    <p className="text-[#00bcd4] uppercase tracking-[5px] font-semibold">
+  <div className="text-center mb-12 md:mb-16">
+    <p className="text-[#00bcd4] uppercase tracking-[3px] sm:tracking-[5px] font-semibold">
       Our Gallery
     </p>
 
-    <h2 className="text-4xl md:text-6xl font-bold text-white mt-4">
+    <h2 className="text-3xl sm:text-4xl md:text-6xl font-bold text-white mt-4">
       Captured
       <span className="text-[#00bcd4]"> Moments</span>
     </h2>
@@ -35,9 +35,9 @@ function Gallery() {
     </p>
   </div>
 
-  <div className="grid grid-cols-2 md:grid-cols-4 gap-5 auto-rows-[250px]">
+  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 sm:gap-5 auto-rows-[220px] md:auto-rows-[250px]">
 
-    <div className="col-span-2 row-span-2 overflow-hidden rounded-3xl group">
+    <div className="md:col-span-2 md:row-span-2 overflow-hidden rounded-3xl group">
       <img
         src={img1}
         alt=""
@@ -70,7 +70,7 @@ function Gallery() {
       />
     </div>
 
-    <div className="row-span-2 overflow-hidden rounded-3xl group">
+    <div className="md:row-span-2 overflow-hidden rounded-3xl group">
       <img
         src={img4}
         alt=""
@@ -78,7 +78,7 @@ function Gallery() {
       />
     </div>
 
-    <div className="col-span-2 overflow-hidden rounded-3xl group">
+    <div className="md:col-span-2 overflow-hidden rounded-3xl group">
       <img
         src={img5}
         alt=""
@@ -102,7 +102,7 @@ function Gallery() {
       />
     </div>
 
-    <div className="col-span-2 row-span-2 overflow-hidden rounded-3xl group">
+    <div className="md:col-span-2 md:row-span-2 overflow-hidden rounded-3xl group">
       <img
         src={img8}
         alt=""
@@ -118,7 +118,7 @@ function Gallery() {
       />
     </div>
 
-    <div className="row-span-2 overflow-hidden rounded-3xl group">
+    <div className="md:row-span-2 overflow-hidden rounded-3xl group">
       <img
         src={img10}
         alt=""
@@ -142,7 +142,7 @@ function Gallery() {
       />
     </div>
 
-    <div className="col-span-2 overflow-hidden rounded-3xl group">
+    <div className="md:col-span-2 overflow-hidden rounded-3xl group">
       <img
         src={img3}
         alt=""
@@ -166,7 +166,7 @@ function Gallery() {
       />
     </div>
 
-    <div className="col-span-2 overflow-hidden rounded-3xl group">
+    <div className="md:col-span-2 overflow-hidden rounded-3xl group">
       <img
         src={img5}
         alt=""
@@ -176,16 +176,16 @@ function Gallery() {
   </div>
 </section>
 {/* ===== OUR MEMORABLE EVENTS ===== */}
-<section className="bg-black py-24 px-6 md:px-16">
+<section className="bg-black py-16 md:py-24 px-4 sm:px-6 md:px-16">
   <div className="max-w-7xl mx-auto">
 
     {/* Heading */}
-    <div className="text-center mb-20">
-      <p className="text-[#00bcd4] uppercase tracking-[5px] font-semibold">
+    <div className="text-center mb-12 md:mb-20">
+      <p className="text-[#00bcd4] uppercase tracking-[3px] sm:tracking-[5px] font-semibold">
         Our Memorable Events
       </p>
 
-      <h2 className="text-4xl md:text-6xl font-bold text-white mt-4">
+      <h2 className="text-3xl sm:text-4xl md:text-6xl font-bold text-white mt-4">
         Moments That
         <span className="text-[#00bcd4]"> Made History</span>
       </h2>
@@ -254,15 +254,15 @@ function Gallery() {
               <img
                 src={event.image}
                 alt={event.title}
-                className="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+                className="w-full h-64 sm:h-80 lg:h-full object-cover group-hover:scale-110 transition duration-700"
               />
             </div>
 
             {/* Content */}
-            <div className="lg:col-span-2 p-8 md:p-10 flex flex-col justify-center">
+            <div className="lg:col-span-2 p-6 sm:p-8 md:p-10 flex flex-col justify-center">
 
               <div className="flex items-center gap-4 mb-4">
-                <span className="text-5xl">
+                <span className="text-4xl sm:text-5xl">
                   {event.icon}
                 </span>
 
@@ -277,7 +277,7 @@ function Gallery() {
                 </div>
               </div>
 
-              <h3 className="text-3xl font-bold text-white mb-4">
+              <h3 className="text-2xl sm:text-3xl font-bold text-white mb-4">
                 {event.title}
               </h3>
 
@@ -287,7 +287,7 @@ function Gallery() {
                 guest experiences.
               </p>
 
-              <div className="flex gap-4 mt-8">
+              <div className="flex flex-wrap gap-3 sm:gap-4 mt-8">
 
                 <div className="bg-[#0a0a0a] px-5 py-3 rounded-xl">
                   <span className="text-[#00bcd4] font-bold">

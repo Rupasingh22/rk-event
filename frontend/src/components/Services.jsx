@@ -31,25 +31,25 @@ function Service() {
         <div className="absolute bottom-20 right-20 w-72 h-72 bg-cyan-500/20 blur-[120px] rounded-full"></div>
 
         {/* Content */}
-        <div className="relative z-10 mt-8 max-w-6xl mx-auto px-6 text-center">
-          <p className="text-[#00bcd4] uppercase tracking-[6px] text-sm font-semibold mb-5">
+        <div className="relative z-10 mt-8 max-w-6xl mx-auto px-4 sm:px-6 text-center">
+          <p className="text-[#00bcd4] uppercase tracking-[3px] sm:tracking-[6px] text-xs sm:text-sm font-semibold mb-5">
             Professional Event Solutions
           </p>
 
-          <h1 className="text-5xl md:text-7xl font-bold text-white leading-tight">
+          <h1 className="text-3xl sm:text-5xl md:text-7xl font-bold text-white leading-tight">
             Creating
             <span className="text-[#00bcd4]"> Extraordinary </span>
             Experiences
           </h1>
 
-          <p className="max-w-3xl mx-auto mt-8 text-gray-300 text-lg leading-relaxed">
+          <p className="max-w-3xl mx-auto mt-6 sm:mt-8 text-gray-300 text-base sm:text-lg leading-relaxed">
             From corporate conferences and product launches to weddings,
             concerts, and private celebrations, we deliver world-class event
             management services designed to create unforgettable moments and
             exceptional experiences.
           </p>
 
-          <div className="flex flex-col sm:flex-row justify-center gap-5 mt-10">
+          <div className="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-5 mt-8 sm:mt-10">
             <Link to="/book-event">
               <button className="px-8 py-4 bg-gradient-to-r from-[#00bcd4] to-[#007c91] rounded-xl text-white font-semibold hover:scale-105 transition-all duration-300 shadow-lg shadow-cyan-500/20">
                 Book Your Event
@@ -86,15 +86,15 @@ function Service() {
         </div>
       </section>
       {/* ===== Premium Services Section ===== */}
-      <section className="bg-[#0a0a0a] py-24 px-6 md:px-16">
+      <section className="bg-[#0a0a0a] py-16 md:py-24 px-4 sm:px-6 md:px-16">
         <div className="max-w-7xl mx-auto">
           {/* Heading */}
-          <div className="text-center mb-16">
-            <p className="text-[#00bcd4] uppercase tracking-[5px] font-semibold">
+          <div className="text-center mb-12 md:mb-16">
+            <p className="text-[#00bcd4] uppercase tracking-[3px] sm:tracking-[5px] font-semibold">
               What We Offer
             </p>
 
-            <h2 className="text-4xl md:text-5xl font-bold text-white mt-4">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-4">
               Our Premium <span className="text-[#00bcd4]">Services</span>
             </h2>
 
@@ -185,16 +185,16 @@ function Service() {
         </div>
       </section>
       {/* ===== WHY CHOOSE US SECTION ===== */}
-      <section className="bg-black py-24 px-6 md:px-16">
+      <section className="bg-black py-16 md:py-24 px-4 sm:px-6 md:px-16">
         <div className="max-w-7xl mx-auto">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             {/* Left Side */}
             <div>
-              <p className="text-[#00bcd4] uppercase tracking-[5px] font-semibold mb-4">
+              <p className="text-[#00bcd4] uppercase tracking-[3px] sm:tracking-[5px] font-semibold mb-4">
                 Why Choose Us
               </p>
 
-              <h2 className="text-4xl md:text-5xl font-bold text-white leading-tight">
+              <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight">
                 Delivering Events That
                 <span className="text-[#00bcd4]">
                   {" "}
@@ -202,7 +202,7 @@ function Service() {
                 </span>
               </h2>
 
-              <p className="text-gray-400 mt-8 leading-relaxed text-lg">
+              <p className="text-gray-400 mt-6 sm:mt-8 leading-relaxed text-base sm:text-lg">
                 We specialize in creating unforgettable experiences through
                 innovative planning, flawless execution, and exceptional
                 attention to detail. Our dedicated team ensures every event
@@ -211,7 +211,7 @@ function Service() {
 
               <div className="mt-10 space-y-5">
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-xl bg-[#00bcd4]/20 flex items-center justify-center text-[#00bcd4] text-xl">
+                  <div className="w-12 h-12 shrink-0 rounded-xl bg-[#00bcd4]/20 flex items-center justify-center text-[#00bcd4] text-xl">
                     ✓
                   </div>
 
@@ -227,7 +227,7 @@ function Service() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-xl bg-[#00bcd4]/20 flex items-center justify-center text-[#00bcd4] text-xl">
+                  <div className="w-12 h-12 shrink-0 rounded-xl bg-[#00bcd4]/20 flex items-center justify-center text-[#00bcd4] text-xl">
                     ✓
                   </div>
 
@@ -242,7 +242,7 @@ function Service() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-xl bg-[#00bcd4]/20 flex items-center justify-center text-[#00bcd4] text-xl">
+                  <div className="w-12 h-12 shrink-0 rounded-xl bg-[#00bcd4]/20 flex items-center justify-center text-[#00bcd4] text-xl">
                     ✓
                   </div>
 
@@ -259,24 +259,24 @@ function Service() {
             </div>
 
             {/* Right Side Stats Cards */}
-            <div className="grid grid-cols-2 gap-6">
-              <div className="bg-[#111] border border-gray-800 rounded-3xl p-8 text-center hover:border-[#00bcd4] transition-all duration-500">
-                <h3 className="text-5xl font-bold text-[#00bcd4]">500+</h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+              <div className="bg-[#111] border border-gray-800 rounded-3xl p-6 sm:p-8 text-center hover:border-[#00bcd4] transition-all duration-500">
+                <h3 className="text-4xl sm:text-5xl font-bold text-[#00bcd4]">500+</h3>
                 <p className="text-gray-300 mt-3">Successful Events</p>
               </div>
 
-              <div className="bg-[#111] border border-gray-800 rounded-3xl p-8 text-center hover:border-[#00bcd4] transition-all duration-500">
-                <h3 className="text-5xl font-bold text-[#00bcd4]">100+</h3>
+              <div className="bg-[#111] border border-gray-800 rounded-3xl p-6 sm:p-8 text-center hover:border-[#00bcd4] transition-all duration-500">
+                <h3 className="text-4xl sm:text-5xl font-bold text-[#00bcd4]">100+</h3>
                 <p className="text-gray-300 mt-3">Corporate Clients</p>
               </div>
 
-              <div className="bg-[#111] border border-gray-800 rounded-3xl p-8 text-center hover:border-[#00bcd4] transition-all duration-500">
-                <h3 className="text-5xl font-bold text-[#00bcd4]">15+</h3>
+              <div className="bg-[#111] border border-gray-800 rounded-3xl p-6 sm:p-8 text-center hover:border-[#00bcd4] transition-all duration-500">
+                <h3 className="text-4xl sm:text-5xl font-bold text-[#00bcd4]">15+</h3>
                 <p className="text-gray-300 mt-3">Years Experience</p>
               </div>
 
-              <div className="bg-[#111] border border-gray-800 rounded-3xl p-8 text-center hover:border-[#00bcd4] transition-all duration-500">
-                <h3 className="text-5xl font-bold text-[#00bcd4]">99%</h3>
+              <div className="bg-[#111] border border-gray-800 rounded-3xl p-6 sm:p-8 text-center hover:border-[#00bcd4] transition-all duration-500">
+                <h3 className="text-4xl sm:text-5xl font-bold text-[#00bcd4]">99%</h3>
                 <p className="text-gray-300 mt-3">Client Satisfaction</p>
               </div>
             </div>
@@ -284,15 +284,15 @@ function Service() {
         </div>
       </section>
       {/* ===== OUR WORK PROCESS SECTION ===== */}
-      <section className="bg-[#0a0a0a] py-24 px-6 md:px-16">
+      <section className="bg-[#0a0a0a] py-16 md:py-24 px-4 sm:px-6 md:px-16">
         <div className="max-w-7xl mx-auto">
           {/* Heading */}
-          <div className="text-center mb-20">
-            <p className="text-[#00bcd4] uppercase tracking-[5px] font-semibold">
+          <div className="text-center mb-16 md:mb-20">
+            <p className="text-[#00bcd4] uppercase tracking-[3px] sm:tracking-[5px] font-semibold">
               How We Work
             </p>
 
-            <h2 className="text-4xl md:text-5xl font-bold text-white mt-4">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-4">
               Our Event Planning <span className="text-[#00bcd4]">Process</span>
             </h2>
 
@@ -303,7 +303,7 @@ function Service() {
           </div>
 
           {/* Process Cards */}
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8">
             {[
               {
                 step: "01",
@@ -353,15 +353,15 @@ function Service() {
         </div>
       </section>
       {/* ===== SIGNATURE EVENT EXPERIENCES ===== */}
-      <section className="bg-black py-24 px-6 md:px-16">
+      <section className="bg-black py-16 md:py-24 px-4 sm:px-6 md:px-16">
         <div className="max-w-7xl mx-auto">
           {/* Heading */}
-          <div className="text-center mb-16">
-            <p className="text-[#00bcd4] uppercase tracking-[5px] font-semibold">
+          <div className="text-center mb-12 md:mb-16">
+            <p className="text-[#00bcd4] uppercase tracking-[3px] sm:tracking-[5px] font-semibold">
               Signature Experiences
             </p>
 
-            <h2 className="text-4xl md:text-5xl font-bold text-white mt-4">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-4">
               Events That Leave a
               <span className="text-[#00bcd4]"> Lasting Impression</span>
             </h2>
@@ -377,7 +377,7 @@ function Service() {
             {/* Service 1 */}
             <div className="group bg-[#111] border border-gray-800 rounded-3xl overflow-hidden hover:border-[#00bcd4] transition-all duration-500">
               <div className="grid lg:grid-cols-2">
-                <div className="overflow-hidden">
+                <div className="overflow-hidden h-64 sm:h-80 lg:h-auto">
                   <img
                     src={service1}
                     alt=""
@@ -385,12 +385,12 @@ function Service() {
                   />
                 </div>
 
-                <div className="p-10 flex flex-col justify-center">
+                <div className="p-6 sm:p-10 flex flex-col justify-center">
                   <span className="text-[#00bcd4] text-sm uppercase tracking-[4px]">
                     Premium Experience
                   </span>
 
-                  <h3 className="text-3xl font-bold text-white mt-3">
+                  <h3 className="text-2xl sm:text-3xl font-bold text-white mt-3">
                     Luxury Wedding Planning
                   </h3>
 
@@ -410,12 +410,12 @@ function Service() {
             {/* Service 2 */}
             <div className="group bg-[#111] border border-gray-800 rounded-3xl overflow-hidden hover:border-[#00bcd4] transition-all duration-500">
               <div className="grid lg:grid-cols-2">
-                <div className="p-10 flex flex-col justify-center order-2 lg:order-1">
+                <div className="p-6 sm:p-10 flex flex-col justify-center order-2 lg:order-1">
                   <span className="text-[#00bcd4] text-sm uppercase tracking-[4px]">
                     Corporate Excellence
                   </span>
 
-                  <h3 className="text-3xl font-bold text-white mt-3">
+                  <h3 className="text-2xl sm:text-3xl font-bold text-white mt-3">
                     Global Corporate Events
                   </h3>
 
@@ -430,7 +430,7 @@ function Service() {
                   </button>
                 </div>
 
-                <div className="overflow-hidden order-1 lg:order-2">
+                <div className="overflow-hidden order-1 lg:order-2 h-64 sm:h-80 lg:h-auto">
                   <img
                     src={service2}
                     alt=""
@@ -443,7 +443,7 @@ function Service() {
             {/* Service 3 */}
             <div className="group bg-[#111] border border-gray-800 rounded-3xl overflow-hidden hover:border-[#00bcd4] transition-all duration-500">
               <div className="grid lg:grid-cols-2">
-                <div className="overflow-hidden">
+                <div className="overflow-hidden h-64 sm:h-80 lg:h-auto">
                   <img
                     src={service3}
                     alt=""
@@ -451,12 +451,12 @@ function Service() {
                   />
                 </div>
 
-                <div className="p-10 flex flex-col justify-center">
+                <div className="p-6 sm:p-10 flex flex-col justify-center">
                   <span className="text-[#00bcd4] text-sm uppercase tracking-[4px]">
                     Entertainment & Production
                   </span>
 
-                  <h3 className="text-3xl font-bold text-white mt-3">
+                  <h3 className="text-2xl sm:text-3xl font-bold text-white mt-3">
                     Concerts & Mega Shows
                   </h3>
 
@@ -476,15 +476,15 @@ function Service() {
         </div>
       </section>
       {/* ===== FEATURED EVENT PORTFOLIO ===== */}
-      <section className="bg-[#0a0a0a] py-24 px-6 md:px-16">
+      <section className="bg-[#0a0a0a] py-16 md:py-24 px-4 sm:px-6 md:px-16">
         <div className="max-w-7xl mx-auto">
           {/* Heading */}
-          <div className="text-center mb-16">
-            <p className="text-[#00bcd4] uppercase tracking-[5px] font-semibold">
+          <div className="text-center mb-12 md:mb-16">
+            <p className="text-[#00bcd4] uppercase tracking-[3px] sm:tracking-[5px] font-semibold">
               Our Portfolio
             </p>
 
-            <h2 className="text-4xl md:text-5xl font-bold text-white mt-4">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-4">
               Events We Have
               <span className="text-[#00bcd4]"> Successfully Delivered</span>
             </h2>
@@ -496,7 +496,7 @@ function Service() {
           </div>
 
           {/* Gallery */}
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
             {[
               {
                 img: img1,
@@ -530,7 +530,7 @@ function Service() {
                 <img
                   src={item.img}
                   alt={item.title}
-                  className="w-full h-[350px] object-cover transition duration-700 group-hover:scale-110"
+                  className="w-full h-[280px] sm:h-[350px] object-cover transition duration-700 group-hover:scale-110"
                 />
 
                 {/* Overlay */}
@@ -554,15 +554,15 @@ function Service() {
         </div>
       </section>
       {/* ===== ELITE EVENT MANAGEMENT SERVICES ===== */}
-      <section className="bg-black py-24 px-6 md:px-16">
+      <section className="bg-black py-16 md:py-24 px-4 sm:px-6 md:px-16">
         <div className="max-w-7xl mx-auto">
           {/* Heading */}
-          <div className="text-center mb-20">
-            <p className="text-[#00bcd4] uppercase tracking-[5px] font-semibold">
+          <div className="text-center mb-12 md:mb-20">
+            <p className="text-[#00bcd4] uppercase tracking-[3px] sm:tracking-[5px] font-semibold">
               Elite Services
             </p>
 
-            <h2 className="text-4xl md:text-5xl font-bold text-white mt-4">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-4">
               Premium Solutions For
               <span className="text-[#00bcd4]"> Extraordinary Events</span>
             </h2>
@@ -573,7 +573,7 @@ function Service() {
             </p>
           </div>
 
-          <div className="grid lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {[
               {
                 icon: "🎯",
@@ -631,15 +631,15 @@ function Service() {
         </div>
       </section>
       {/* ===== PRICING & SPECIAL OFFERS SECTION ===== */}
-      <section className="bg-[#0a0a0a] py-24 px-6 md:px-16">
+      <section className="bg-[#0a0a0a] py-16 md:py-24 px-4 sm:px-6 md:px-16">
         <div className="max-w-7xl mx-auto">
           {/* Heading */}
-          <div className="text-center mb-20">
-            <p className="text-[#00bcd4] uppercase tracking-[5px] font-semibold">
+          <div className="text-center mb-14 md:mb-20">
+            <p className="text-[#00bcd4] uppercase tracking-[3px] sm:tracking-[5px] font-semibold">
               Pricing Plans
             </p>
 
-            <h2 className="text-4xl md:text-5xl font-bold text-white mt-4">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-4">
               Flexible Packages For
               <span className="text-[#00bcd4]"> Every Event</span>
             </h2>
@@ -651,12 +651,12 @@ function Service() {
           </div>
 
           {/* Pricing Cards */}
-          <div className="grid lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-8">
             {/* Basic */}
-            <div className="bg-[#111] border border-gray-800 rounded-3xl p-10 text-center hover:border-[#00bcd4] transition-all duration-500">
+            <div className="bg-[#111] border border-gray-800 rounded-3xl p-6 sm:p-10 text-center hover:border-[#00bcd4] transition-all duration-500">
               <h3 className="text-2xl font-bold text-white">Silver Package</h3>
 
-              <h2 className="text-5xl font-bold text-[#00bcd4] my-6">
+              <h2 className="text-4xl sm:text-5xl font-bold text-[#00bcd4] my-6">
                 ₹29,999
               </h2>
 
@@ -675,15 +675,15 @@ function Service() {
             </div>
 
             {/* Popular */}
-            <div className="relative bg-[#111] border-2 border-[#00bcd4] rounded-3xl p-10 text-center scale-105 shadow-[0_0_35px_rgba(0,188,212,0.25)]">
+            <div className="relative bg-[#111] border-2 border-[#00bcd4] rounded-3xl p-6 sm:p-10 text-center lg:scale-105 shadow-[0_0_35px_rgba(0,188,212,0.25)]">
               {/* Badge */}
-              <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#00bcd4] text-black px-6 py-2 rounded-full font-bold text-sm">
+              <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#00bcd4] text-black px-6 py-2 rounded-full font-bold text-sm whitespace-nowrap">
                 MOST POPULAR
               </div>
 
               <h3 className="text-2xl font-bold text-white">Gold Package</h3>
 
-              <h2 className="text-5xl font-bold text-[#00bcd4] my-6">
+              <h2 className="text-4xl sm:text-5xl font-bold text-[#00bcd4] my-6">
                 ₹59,999
               </h2>
 
@@ -704,12 +704,12 @@ function Service() {
             </div>
 
             {/* Premium */}
-            <div className="bg-[#111] border border-gray-800 rounded-3xl p-10 text-center hover:border-[#00bcd4] transition-all duration-500">
+            <div className="bg-[#111] border border-gray-800 rounded-3xl p-6 sm:p-10 text-center hover:border-[#00bcd4] transition-all duration-500">
               <h3 className="text-2xl font-bold text-white">
                 Platinum Package
               </h3>
 
-              <h2 className="text-5xl font-bold text-[#00bcd4] my-6">
+              <h2 className="text-4xl sm:text-5xl font-bold text-[#00bcd4] my-6">
                 ₹99,999
               </h2>
 
@@ -732,8 +732,8 @@ function Service() {
           </div>
 
           {/* Special Offer Banner */}
-          <div className="mt-20 bg-gradient-to-r from-[#00bcd4] to-[#007c91] rounded-3xl p-10 text-center">
-            <h2 className="text-3xl md:text-4xl font-bold text-white">
+          <div className="mt-14 md:mt-20 bg-gradient-to-r from-[#00bcd4] to-[#007c91] rounded-3xl p-6 sm:p-10 text-center">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white">
               🎉 Limited Time Offer
             </h2>
 
@@ -750,15 +750,15 @@ function Service() {
         </div>
       </section>
       {/* ===== CLIENT TESTIMONIALS SECTION ===== */}
-      <section className="bg-black py-24 px-6 md:px-16">
+      <section className="bg-black py-16 md:py-24 px-4 sm:px-6 md:px-16">
         <div className="max-w-7xl mx-auto">
           {/* Heading */}
-          <div className="text-center mb-16">
-            <p className="text-[#00bcd4] uppercase tracking-[5px] font-semibold">
+          <div className="text-center mb-12 md:mb-16">
+            <p className="text-[#00bcd4] uppercase tracking-[3px] sm:tracking-[5px] font-semibold">
               Testimonials
             </p>
 
-            <h2 className="text-4xl md:text-5xl font-bold text-white mt-4">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-4">
               What Our
               <span className="text-[#00bcd4]"> Clients Say</span>
             </h2>
@@ -770,7 +770,7 @@ function Service() {
           </div>
 
           {/* Reviews */}
-          <div className="grid lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {[
               {
                 name: "Rahul Sharma",
@@ -805,7 +805,7 @@ function Service() {
 
                 {/* Client Info */}
                 <div className="flex items-center gap-4">
-                  <div className="w-14 h-14 rounded-full bg-gradient-to-r from-[#00bcd4] to-[#007c91] flex items-center justify-center text-white font-bold text-xl">
+                  <div className="w-14 h-14 shrink-0 rounded-full bg-gradient-to-r from-[#00bcd4] to-[#007c91] flex items-center justify-center text-white font-bold text-xl">
                     {client.name.charAt(0)}
                   </div>
 
@@ -821,52 +821,52 @@ function Service() {
         </div>
       </section>
       {/* ===== EXPERIENCE THE DIFFERENCE ===== */}
-      <section className="relative bg-black py-28 px-6 md:px-16 overflow-hidden">
+      <section className="relative bg-black py-16 md:py-28 px-4 sm:px-6 md:px-16 overflow-hidden">
         {/* Background Glow */}
         <div className="absolute top-0 left-0 w-96 h-96 bg-cyan-500/10 blur-[150px] rounded-full"></div>
         <div className="absolute bottom-0 right-0 w-96 h-96 bg-cyan-500/10 blur-[150px] rounded-full"></div>
 
-        <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+        <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left Content */}
           <div>
-            <span className="text-[#00bcd4] uppercase tracking-[5px] font-semibold">
+            <span className="text-[#00bcd4] uppercase tracking-[3px] sm:tracking-[5px] font-semibold">
               Experience The Difference
             </span>
 
-            <h2 className="text-5xl md:text-6xl font-bold text-white mt-6 leading-tight">
+            <h2 className="text-3xl sm:text-5xl md:text-6xl font-bold text-white mt-6 leading-tight">
               We Don't Just
               <span className="text-[#00bcd4]"> Organize Events</span>
               <br />
               We Create Memories
             </h2>
 
-            <p className="text-gray-400 mt-8 text-lg leading-relaxed">
+            <p className="text-gray-400 mt-6 sm:mt-8 text-base sm:text-lg leading-relaxed">
               Every event tells a story. Our mission is to transform ordinary
               gatherings into extraordinary experiences that people remember for
               years.
             </p>
 
-            <div className="flex gap-8 mt-10">
+            <div className="flex flex-wrap gap-6 sm:gap-8 mt-10">
               <div>
-                <h3 className="text-4xl font-bold text-[#00bcd4]">15+</h3>
+                <h3 className="text-3xl sm:text-4xl font-bold text-[#00bcd4]">15+</h3>
                 <p className="text-gray-400">Years Experience</p>
               </div>
 
               <div>
-                <h3 className="text-4xl font-bold text-[#00bcd4]">500+</h3>
+                <h3 className="text-3xl sm:text-4xl font-bold text-[#00bcd4]">500+</h3>
                 <p className="text-gray-400">Events Delivered</p>
               </div>
 
               <div>
-                <h3 className="text-4xl font-bold text-[#00bcd4]">99%</h3>
+                <h3 className="text-3xl sm:text-4xl font-bold text-[#00bcd4]">99%</h3>
                 <p className="text-gray-400">Happy Clients</p>
               </div>
             </div>
           </div>
 
           {/* Right Floating Cards */}
-          <div className="relative h-[550px]">
-            <div className="absolute top-0 left-0 bg-[#111] border border-gray-800 rounded-3xl p-8 w-72 hover:scale-105 transition-all duration-500 hover:border-[#00bcd4]">
+          <div className="flex flex-col gap-6 lg:block lg:relative lg:h-[550px]">
+            <div className="lg:absolute lg:top-0 lg:left-0 bg-[#111] border border-gray-800 rounded-3xl p-6 sm:p-8 w-full lg:w-72 hover:scale-105 transition-all duration-500 hover:border-[#00bcd4]">
               <div className="text-5xl mb-4">🎤</div>
               <h3 className="text-white text-xl font-bold">Live Concerts</h3>
               <p className="text-gray-400 mt-3">
@@ -874,7 +874,7 @@ function Service() {
               </p>
             </div>
 
-            <div className="absolute top-28 right-0 bg-[#111] border border-gray-800 rounded-3xl p-8 w-72 hover:scale-105 transition-all duration-500 hover:border-[#00bcd4]">
+            <div className="lg:absolute lg:top-28 lg:right-0 bg-[#111] border border-gray-800 rounded-3xl p-6 sm:p-8 w-full lg:w-72 hover:scale-105 transition-all duration-500 hover:border-[#00bcd4]">
               <div className="text-5xl mb-4">💍</div>
               <h3 className="text-white text-xl font-bold">Luxury Weddings</h3>
               <p className="text-gray-400 mt-3">
@@ -882,7 +882,7 @@ function Service() {
               </p>
             </div>
 
-            <div className="absolute bottom-0 left-16 bg-[#111] border border-gray-800 rounded-3xl p-8 w-72 hover:scale-105 transition-all duration-500 hover:border-[#00bcd4]">
+            <div className="lg:absolute lg:bottom-0 lg:left-16 bg-[#111] border border-gray-800 rounded-3xl p-6 sm:p-8 w-full lg:w-72 hover:scale-105 transition-all duration-500 hover:border-[#00bcd4]">
               <div className="text-5xl mb-4">🚀</div>
               <h3 className="text-white text-xl font-bold">Product Launches</h3>
               <p className="text-gray-400 mt-3">

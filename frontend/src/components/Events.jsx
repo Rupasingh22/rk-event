@@ -135,26 +135,26 @@ function Events() {
 ];
   return (
     <>
-    <section className="bg-[#0a0a0a] py-24 px-6 md:px-16">
+    <section className="bg-[#0a0a0a] py-16 md:py-24 px-4 sm:px-6 md:px-16">
 
-  <div className="text-center mb-16">
-    <p className="text-[#00bcd4] uppercase tracking-[5px]">
+  <div className="text-center mb-12 md:mb-16">
+    <p className="text-[#00bcd4] uppercase tracking-[3px] sm:tracking-[5px]">
       Event Collection
     </p>
 
-    <h2 className="text-5xl font-bold text-white mt-4">
+    <h2 className="text-3xl sm:text-5xl font-bold text-white mt-4">
       Explore Our
       <span className="text-[#00bcd4]"> Events</span>
     </h2>
   </div>
 
-  <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
 
     {events.map((event, index) => (
       <div
         key={index}
         onClick={() => setSelectedEvent(event)}
-        className="group cursor-pointer relative overflow-hidden rounded-3xl h-[350px]"
+        className="group cursor-pointer relative overflow-hidden rounded-3xl h-[300px] sm:h-[350px]"
       >
         <img
           src={event.image}

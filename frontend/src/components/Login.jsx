@@ -96,9 +96,9 @@ function Login() {
       </div>
 
       {/* RIGHT SIDE LOGIN */}
-      <div className="w-full lg:w-[40%] flex justify-center items-center px-8 mt-4">
+      <div className="w-full lg:w-[40%] flex justify-center items-center px-6 sm:px-8 py-12 lg:py-0 lg:mt-4">
         <div className="w-full max-w-md">
-          <h2 className="text-white text-5xl font-bold">Welcome Back</h2>
+          <h2 className="text-white text-3xl sm:text-5xl font-bold">Welcome Back</h2>
 
           <p className="text-gray-400 mt-4">Login to continue your journey.</p>
 

@@ -3,11 +3,11 @@ function ProfileSettings() {
 
   return (
     <div>
-      <h1 className="text-4xl font-bold text-white">
+      <h1 className="text-2xl sm:text-4xl font-bold text-white">
         Profile Settings
       </h1>
 
-      <div className="bg-[#0d1f29] rounded-3xl p-8 mt-8">
+      <div className="bg-[#0d1f29] rounded-3xl p-5 sm:p-8 mt-8">
 
         <div className="mb-5">
           <label className="text-gray-400 block mb-2">

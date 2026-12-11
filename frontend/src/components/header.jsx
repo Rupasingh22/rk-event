@@ -1,10 +1,13 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
+import { Menu, X } from "lucide-react";
 
 const Header = () => {
   const [admin, setAdmin] = useState(null);
   const [user, setUser] = useState(null);
   const [showProfileMenu, setShowProfileMenu] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [mobileEventsOpen, setMobileEventsOpen] = useState(false);
 
   useEffect(() => {
     const loggedInUser = localStorage.getItem("user");
@@ -39,15 +42,32 @@ const Header = () => {
     },
   ];
 
+  const closeMobileMenu = () => {
+    setMobileMenuOpen(false);
+    setMobileEventsOpen(false);
+  };
+
   return (
     <header className="fixed top-0 left-0 w-full bg-[#002b36] text-white shadow-md z-50">
       <div className="max-w-7xl mx-auto flex justify-between items-center p-4">
         <h1 className="text-2xl font-bold cursor-pointer">
-          <Link to="/">RK EVENT</Link>
+          <Link to="/" onClick={closeMobileMenu}>
+            RK EVENT
+          </Link>
         </h1>
 
-        <nav className="relative">
-          <ul className="flex space-x-8">
+        <button
+          type="button"
+          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+          className="lg:hidden text-white hover:text-[#00bcd4] transition-colors p-1"
+          aria-label="Toggle Menu"
+          aria-expanded={mobileMenuOpen}
+        >
+          {mobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+        </button>
+
+        <nav className="relative hidden lg:block">
+          <ul className="flex items-center lg:space-x-5 xl:space-x-8 whitespace-nowrap">
             <li>
               <Link
                 to="/"
@@ -182,6 +202,139 @@ const Header = () => {
           </ul>
         </nav>
       </div>
+
+      {/* Mobile & Tablet Navigation */}
+      {mobileMenuOpen && (
+        <nav className="lg:hidden bg-[#002b36] border-t border-white/10 px-6 py-4 max-h-[calc(100vh-64px)] overflow-y-auto">
+          <ul className="flex flex-col space-y-3">
+            <li>
+              <Link
+                to="/"
+                onClick={closeMobileMenu}
+                className="block py-2 hover:text-[#00bcd4] transition-colors duration-300"
+              >
+                Home
+              </Link>
+            </li>
+            <li>
+              <Link
+                to="/service"
+                onClick={closeMobileMenu}
+                className="block py-2 hover:text-[#00bcd4] transition-colors duration-300"
+              >
+                Services
+              </Link>
+            </li>
+            <li>
+              <Link
+                to="/gallery"
+                onClick={closeMobileMenu}
+                className="block py-2 hover:text-[#00bcd4] transition-colors duration-300"
+              >
+                Gallery
+              </Link>
+            </li>
+            <li>
+              <div className="flex items-center justify-between py-2">
+                <Link
+                  to="/events"
+                  onClick={closeMobileMenu}
+                  className="hover:text-[#00bcd4] transition-colors duration-300"
+                >
+                  Events
+                </Link>
+                <button
+                  type="button"
+                  onClick={() => setMobileEventsOpen(!mobileEventsOpen)}
+                  className="hover:text-[#00bcd4] transition-colors duration-300 px-2"
+                  aria-label="Toggle Events Submenu"
+                >
+                  {mobileEventsOpen ? "▲" : "▼"}
+                </button>
+              </div>
+              {mobileEventsOpen && (
+                <ul className="ml-4 mt-1 space-y-1 border-l border-[#00bcd4]/40 pl-3">
+                  {events.map((event, index) => (
+                    <li key={index}>
+                      <a
+                        href={event.path}
+                        onClick={closeMobileMenu}
+                        className="block py-1.5 text-sm text-gray-200 hover:text-[#00bcd4]"
+                      >
+                        {event.name}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </li>
+            <li>
+              <Link
+                to="/testimonials"
+                onClick={closeMobileMenu}
+                className="block py-2 hover:text-[#00bcd4] transition-colors duration-300"
+              >
+                Testimonials
+              </Link>
+            </li>
+            <li>
+              <Link
+                to="/contact"
+                onClick={closeMobileMenu}
+                className="block py-2 hover:text-[#00bcd4] transition-colors duration-300"
+              >
+                Contact us
+              </Link>
+            </li>
+            <li>
+              <Link
+                to="/book-event"
+                onClick={closeMobileMenu}
+                className="block py-2 hover:text-[#00bcd4] transition-colors duration-300"
+              >
+                Book Event
+              </Link>
+            </li>
+            {user || admin ? (
+              <li className="pt-2 border-t border-white/10 space-y-2">
+                <Link
+                  to={admin ? "/admin-dashboard" : "/dashboard"}
+                  onClick={closeMobileMenu}
+                  className="block py-2 text-[#00bcd4] font-semibold"
+                >
+                  {admin ? "Admin Profile" : `${user?.name} (Profile)`}
+                </Link>
+                <button
+                  onClick={() => {
+                    closeMobileMenu();
+                    handleLogout();
+                  }}
+                  className="w-full text-left py-2 text-red-400 hover:text-red-300"
+                >
+                  Logout
+                </button>
+              </li>
+            ) : (
+              <li className="pt-2 border-t border-white/10 flex flex-col space-y-2">
+                <Link
+                  to="/login"
+                  onClick={closeMobileMenu}
+                  className="block py-2 hover:text-[#00bcd4] transition-colors duration-300"
+                >
+                  Login
+                </Link>
+                <Link
+                  to="/register"
+                  onClick={closeMobileMenu}
+                  className="block py-2 hover:text-[#00bcd4] transition-colors duration-300"
+                >
+                  Register
+                </Link>
+              </li>
+            )}
+          </ul>
+        </nav>
+      )}
     </header>
   );
 };

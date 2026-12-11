@@ -90,7 +90,7 @@ const CorporateEvent = () => {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative h-screen overflow-hidden">
+      <section className="relative min-h-screen md:h-screen flex items-center justify-center overflow-hidden py-16 md:py-0">
         <img
           src={corporateHero}
           alt="Corporate Event"
@@ -99,13 +99,13 @@ const CorporateEvent = () => {
 
         <div className="absolute inset-0 bg-black/70"></div>
 
-        <div className="relative z-10 flex items-center justify-center h-full text-center px-6">
+        <div className="relative z-10 flex items-center justify-center h-full text-center px-4 sm:px-6">
           <div>
             <motion.p
               initial={{ opacity: 0, y: -30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="uppercase tracking-[6px] text-indigo-400"
+              className="uppercase tracking-[3px] sm:tracking-[6px] text-indigo-400"
             >
               Corporate Event Management
             </motion.p>
@@ -114,7 +114,7 @@ const CorporateEvent = () => {
               initial={{ opacity: 0, y: 60 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
-              className="text-5xl md:text-7xl font-bold text-white mt-6"
+              className="text-3xl sm:text-5xl md:text-7xl font-bold text-white mt-6"
             >
               Corporate Events
               <br />
@@ -125,7 +125,7 @@ const CorporateEvent = () => {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.5 }}
-              className="text-gray-300 mt-6 max-w-2xl mx-auto text-lg"
+              className="text-gray-300 mt-6 max-w-2xl mx-auto text-base sm:text-lg"
             >
               From conferences and product launches to award ceremonies and
               networking events, we create professional experiences that leave
@@ -136,7 +136,7 @@ const CorporateEvent = () => {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ delay: 0.8 }}
-              className="flex flex-col md:flex-row justify-center gap-4 mt-10"
+              className="flex flex-col sm:flex-row justify-center items-center gap-4 mt-10"
             >
               <Link to="/book-event">
                 <button className="bg-indigo-500 hover:bg-indigo-600 transition px-8 py-4 rounded-full text-white font-semibold">
@@ -153,13 +153,13 @@ const CorporateEvent = () => {
       </section>
 
       {/* Services Section */}
-      <section className="bg-[#0a0a0a] py-24 px-6 md:px-16">
-        <div className="text-center mb-16">
-          <p className="uppercase tracking-[5px] text-indigo-400">
+      <section className="bg-[#0a0a0a] py-16 md:py-24 px-4 sm:px-6 md:px-16">
+        <div className="text-center mb-12 md:mb-16">
+          <p className="uppercase tracking-[3px] sm:tracking-[5px] text-indigo-400">
             Our Services
           </p>
 
-          <h2 className="text-4xl md:text-5xl font-bold text-white mt-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-4">
             Corporate Event
             <span className="text-indigo-500"> Solutions</span>
           </h2>
@@ -170,7 +170,7 @@ const CorporateEvent = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
           {services.map((service, index) => (
             <motion.div
               key={index}
@@ -192,13 +192,13 @@ const CorporateEvent = () => {
       </section>
 
       {/* Packages Section */}
-      <section className="bg-black py-24 px-6 md:px-16">
-        <div className="text-center mb-16">
-          <p className="uppercase tracking-[5px] text-indigo-400">
+      <section className="bg-black py-16 md:py-24 px-4 sm:px-6 md:px-16">
+        <div className="text-center mb-12 md:mb-16">
+          <p className="uppercase tracking-[3px] sm:tracking-[5px] text-indigo-400">
             Event Packages
           </p>
 
-          <h2 className="text-4xl md:text-5xl font-bold text-white mt-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-4">
             Choose Your Perfect
             <span className="text-indigo-500"> Corporate Plan</span>
           </h2>
@@ -209,7 +209,7 @@ const CorporateEvent = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {packages.map((item, index) => (
             <motion.div
               key={index}
@@ -223,8 +223,8 @@ const CorporateEvent = () => {
                 <h3 className="text-white text-xl font-bold">{item.title}</h3>
               </div>
 
-              <div className="p-8">
-                <h4 className="text-5xl font-bold text-white">{item.price}</h4>
+              <div className="p-6 sm:p-8">
+                <h4 className="text-4xl xl:text-5xl font-bold text-white">{item.price}</h4>
 
                 <p className="text-gray-400 mt-6 leading-7">
                   {item.description}
@@ -248,13 +248,13 @@ const CorporateEvent = () => {
       </section>
 
       {/* Gallery Section */}
-      <section className="bg-[#0a0a0a] py-24 px-6 md:px-16">
-        <div className="text-center mb-16">
-          <p className="uppercase tracking-[5px] text-indigo-400">
+      <section className="bg-[#0a0a0a] py-16 md:py-24 px-4 sm:px-6 md:px-16">
+        <div className="text-center mb-12 md:mb-16">
+          <p className="uppercase tracking-[3px] sm:tracking-[5px] text-indigo-400">
             Event Highlights
           </p>
 
-          <h2 className="text-4xl md:text-5xl font-bold text-white mt-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mt-4">
             Corporate Event
             <span className="text-indigo-500"> Gallery</span>
           </h2>
@@ -276,7 +276,7 @@ const CorporateEvent = () => {
               <img
                 src={img}
                 alt="Corporate Gallery"
-                className="w-full h-[350px] object-cover transition duration-700 group-hover:scale-110"
+                className="w-full h-[260px] sm:h-[350px] object-cover transition duration-700 group-hover:scale-110"
               />
             </motion.div>
           ))}
@@ -284,8 +284,8 @@ const CorporateEvent = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="bg-indigo-500 py-20 text-center">
-        <h2 className="text-4xl md:text-5xl font-bold text-white">
+      <section className="bg-indigo-500 py-16 md:py-20 px-6 text-center">
+        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white">
           Ready To Host A Successful Corporate Event?
         </h2>
 

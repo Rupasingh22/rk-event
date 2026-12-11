@@ -13,7 +13,7 @@ function Contact() {
   };
 
   return (
-    <section className="min-h-screen bg-black relative overflow-hidden py-24 px-6">
+    <section className="min-h-screen bg-black relative overflow-hidden py-16 md:py-24 px-4 sm:px-6">
 
       {/* Background Glow */}
       <div className="absolute top-20 left-20 w-72 h-72 bg-cyan-500/20 blur-[150px] rounded-full"></div>
@@ -22,12 +22,12 @@ function Contact() {
       <div className="max-w-7xl mx-auto">
 
         {/* Heading */}
-        <div className="text-center mb-20">
-          <p className="text-[#00bcd4] uppercase tracking-[5px] font-semibold">
+        <div className="text-center mb-12 md:mb-20">
+          <p className="text-[#00bcd4] uppercase tracking-[3px] sm:tracking-[5px] font-semibold">
             Contact Us
           </p>
 
-          <h1 className="text-5xl md:text-7xl font-bold text-white mt-4">
+          <h1 className="text-3xl sm:text-5xl md:text-7xl font-bold text-white mt-4">
             Let's Create Something
             <span className="text-[#00bcd4]"> Extraordinary</span>
           </h1>
@@ -38,7 +38,7 @@ function Contact() {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-3 gap-10">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-10">
 
           {/* Left Contact Cards */}
           <div className="space-y-6">
@@ -76,9 +76,9 @@ function Contact() {
           </div>
 
           {/* Center Form */}
-          <div className="lg:col-span-1 bg-[#111]/70 backdrop-blur-xl border border-gray-800 rounded-[40px] p-10 shadow-[0_0_50px_rgba(0,188,212,0.15)]">
+          <div className="lg:col-span-1 bg-[#111]/70 backdrop-blur-xl border border-gray-800 rounded-3xl sm:rounded-[40px] p-6 sm:p-10 shadow-[0_0_50px_rgba(0,188,212,0.15)]">
 
-            <h2 className="text-3xl font-bold text-white mb-8">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-6 sm:mb-8">
               Request A Consultation
             </h2>
 
@@ -132,7 +132,7 @@ function Contact() {
           <div className="space-y-6">
 
             <div className="bg-[#111]/80 border border-gray-800 rounded-3xl p-8 text-center hover:border-[#00bcd4] transition-all duration-500">
-              <h2 className="text-6xl font-bold text-[#00bcd4]">
+              <h2 className="text-5xl sm:text-6xl font-bold text-[#00bcd4]">
                 500+
               </h2>
               <p className="text-gray-400 mt-3">
@@ -141,7 +141,7 @@ function Contact() {
             </div>
 
             <div className="bg-[#111]/80 border border-gray-800 rounded-3xl p-8 text-center hover:border-[#00bcd4] transition-all duration-500">
-              <h2 className="text-6xl font-bold text-[#00bcd4]">
+              <h2 className="text-5xl sm:text-6xl font-bold text-[#00bcd4]">
                 99%
               </h2>
               <p className="text-gray-400 mt-3">

@@ -65,8 +65,8 @@ const Home = () => {
         <div className="absolute inset-0 bg-black bg-opacity-60"></div>
 
         {/* Text Content */}
-        <div className="relative z-10 px-4">
-          <h2 className="text-3xl md:text-5xl font-light">
+        <div className="relative z-10 px-12 sm:px-4">
+          <h2 className="text-2xl sm:text-3xl md:text-5xl font-light">
             {" "}
             <TypeAnimation
               sequence={["One Stop For", 1000]}
@@ -75,7 +75,7 @@ const Home = () => {
               repeat={Infinity}
             />
           </h2>
-          <h1 className="text-5xl md:text-7xl font-bold mt-2">
+          <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold mt-2">
             {" "}
             <TypeAnimation
               sequence={["Event Planner", 1000]}
@@ -84,7 +84,7 @@ const Home = () => {
               repeat={Infinity}
             />
           </h1>
-          <p className="mt-4 tracking-[0.4em] text-sm md:text-base">
+          <p className="mt-4 tracking-[0.2em] sm:tracking-[0.4em] text-sm md:text-base">
             <TypeAnimation
               sequence={["Visit Our Loaction", 1000]}
               wrapper="span"
@@ -97,21 +97,21 @@ const Home = () => {
         {/* Navigation Arrows */}
         <button
           onClick={prevSlide}
-          className="absolute left-5 top-1/2 -translate-y-1/2 text-3xl md:text-5xl text-white bg-black/30 hover:bg-black/50 rounded-full p-2"
+          className="absolute left-2 sm:left-5 top-1/2 -translate-y-1/2 text-2xl sm:text-3xl md:text-5xl text-white bg-black/30 hover:bg-black/50 rounded-full p-2"
         >
           &#8249;
         </button>
         <button
           onClick={nextSlide}
-          className="absolute right-5 top-1/2 -translate-y-1/2 text-3xl md:text-5xl text-white bg-black/30 hover:bg-black/50 rounded-full p-2"
+          className="absolute right-2 sm:right-5 top-1/2 -translate-y-1/2 text-2xl sm:text-3xl md:text-5xl text-white bg-black/30 hover:bg-black/50 rounded-full p-2"
         >
           &#8250;
         </button>
       </section>
 
       {/* ========== ABOUT SECTION ========== */}
-      <section id="about" className="py-16 px-8 md:px-20 bg-[#0a0a0a]">
-        <div className="grid md:grid-cols-2 gap-16 items-stretch">
+      <section id="about" className="py-12 md:py-16 px-4 sm:px-8 md:px-20 bg-[#0a0a0a]">
+        <div className="grid md:grid-cols-2 gap-8 md:gap-16 items-stretch">
           {/* Left side - Image */}
           <div className="flex justify-center">
             <img
@@ -159,7 +159,7 @@ const Home = () => {
               stress-free, and truly special.
             </p>
 
-            <div className="grid grid-cols-2 gap-3 text-teal-400">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-teal-400">
               <p>→ Professional Event Planning</p>
               <p>→ Creative Theme & Decoration</p>
               <p>→ Seamless Event Coordination</p>
@@ -171,14 +171,14 @@ const Home = () => {
 
       {/* ------------- 3rd Section: Event Management Features ------------- */}
       {/* ======== Features Section ======== */}
-      <section className="bg-black text-white py-20 px-6 md:px-16">
-        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <section className="bg-black text-white py-16 md:py-20 px-4 sm:px-6 md:px-16">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 md:gap-12 items-center">
           {/* Left Side Text */}
           <div>
             <p className="uppercase text-[#00bcd4] tracking-widest mb-3">
               We Are RK Event Management
             </p>
-            <h2 className="text-4xl md:text-5xl font-bold leading-snug">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold leading-snug">
               No.1 <span className="text-[#00bcd4]">Events</span> Management
             </h2>
             <p className="mt-6 text-gray-300">
@@ -198,7 +198,7 @@ const Home = () => {
           </div>
 
           {/* Right Side Cards */}
-          <div className="grid grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
             {[
               {
                 icon: "🤝",
@@ -237,9 +237,9 @@ const Home = () => {
       </section>
 
       {/* ========== 4th Section: Expert Instructors ========== */}
-      <section className="py-20 bg-[#0a0a0a] text-white">
-        <div className="max-w-7xl mx-auto px-6 text-center">
-          <h2 className="text-4xl font-bold mb-4 text-[#00bcd4]">
+      <section className="py-16 md:py-20 bg-[#0a0a0a] text-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 text-center">
+          <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-[#00bcd4]">
             Expert Event Planners
           </h2>
           <p className="text-gray-400 max-w-3xl mx-auto mb-12">
@@ -253,7 +253,7 @@ const Home = () => {
             experiences.
           </p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
             {[
               { name: "Riya Sharma", title: "Event Planner", img: img1 },
               { name: "Arjun Mehta", title: "Event Planner", img: img2 },
@@ -315,9 +315,9 @@ const Home = () => {
       </section>
 
       {/* ======== 5th Section: Event Listing ======== */}
-      <section className="bg-[#0a0a0a] text-white py-20 px-6 md:px-16">
+      <section className="bg-[#0a0a0a] text-white py-16 md:py-20 px-4 sm:px-6 md:px-16">
         <div className="max-w-7xl mx-auto text-center mb-12">
-          <h2 className="text-4xl md:text-5xl font-bold text-white">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white">
             Event <span className="text-[#00bcd4]">Listing</span>
           </h2>
           <p className="text-gray-400 mt-3 max-w-2xl mx-auto">
@@ -330,7 +330,7 @@ const Home = () => {
         </div>
 
         {/* Cards */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-10">
           {[
             {
               date: "26",
@@ -437,11 +437,11 @@ const Home = () => {
 
       {/* 🔹 OUR MEMORABLE EVENTS SECTION 🔹 */}
       <section className="w-full bg-black py-12 px-4 relative">
-        <h2 className="text-4xl md:text-5xl font-bold text-white text-center mb-10">
+        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white text-center mb-10">
           Our Memorable <span className="text-[#00bcd4]">Events</span>
         </h2>
 
-        <div className="grid grid-cols-3 gap-0">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-0">
           {[
             // Row 1
             {
@@ -499,18 +499,18 @@ const Home = () => {
               key={vid.id}
               className={`relative group overflow-hidden cursor-pointer ${
                 i % 4 === 0
-                  ? "col-span-1"
+                  ? "md:col-span-1"
                   : i % 4 === 1
-                    ? "col-span-2"
+                    ? "md:col-span-2"
                     : i % 4 === 2
-                      ? "col-span-2"
-                      : "col-span-1"
+                      ? "md:col-span-2"
+                      : "md:col-span-1"
               }`}
               onClick={() => window.open(vid.src, "_blank")}
             >
               <video
                 src={vid.src}
-                className="w-full h-72 object-cover transition-transform duration-700 group-hover:scale-110"
+                className="w-full h-64 sm:h-72 object-cover transition-transform duration-700 group-hover:scale-110"
                 muted
                 loop
               />
@@ -518,9 +518,9 @@ const Home = () => {
               <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
 
               {/* Overlay Text */}
-              <div className="absolute bottom-0 left-0 p-6 z-10 text-white transition-all duration-500 group-hover:translate-y-[-5px]">
-                <h3 className="text-xl font-semibold">{vid.title}</h3>
-                <p className="text-sm text-gray-300 mt-1">{vid.desc}</p>
+              <div className="absolute bottom-0 left-0 p-4 sm:p-6 z-10 text-white transition-all duration-500 group-hover:translate-y-[-5px]">
+                <h3 className="text-lg sm:text-xl font-semibold">{vid.title}</h3>
+                <p className="text-xs sm:text-sm text-gray-300 mt-1">{vid.desc}</p>
               </div>
 
               {/* Play Icon on Hover */}
@@ -537,12 +537,12 @@ const Home = () => {
       {/* ========== OUR LOCATION SECTION ========== */}
       <section
         id="location"
-        className="bg-[#0a0a0a] text-gray-200 py-20 px-6 md:px-16"
+        className="bg-[#0a0a0a] text-gray-200 py-16 md:py-20 px-4 sm:px-6 md:px-16"
       >
-        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-8 md:gap-12 items-center">
           {/* Left Side - Text */}
           <div>
-            <h2 className="text-4xl md:text-5xl font-bold mb-6">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-6">
               Our <span className="text-[#00bcd4]">Locations</span>
             </h2>
             <p className="text-gray-400 mb-6">
@@ -615,7 +615,7 @@ const Home = () => {
               height="400"
               allowFullScreen=""
               loading="lazy"
-              className="border-0 w-full h-[400px] md:h-[450px]"
+              className="border-0 w-full h-[300px] sm:h-[400px] md:h-[450px]"
             ></iframe>
           </div>
         </div>

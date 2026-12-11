@@ -5,9 +5,11 @@ import {
   FaCalendarAlt,
   FaSignOutAlt,
 } from "react-icons/fa";
+import { Menu, X } from "lucide-react";
 
 function AdminDashboard() {
   const [activeTab, setActiveTab] = useState("users");
+  const [sidebarOpen, setSidebarOpen] = useState(false);
 
   const [stats, setStats] = useState({});
   const [users, setUsers] = useState([]);
@@ -63,12 +65,33 @@ function AdminDashboard() {
     window.location.href = "/admin-login";
   };
 
+  const selectTab = (tab) => {
+    setActiveTab(tab);
+    setSidebarOpen(false);
+  };
+
   return (
-    <div className="min-h-screen flex bg-[#08141b]">
+    <div className="min-h-screen flex flex-col lg:flex-row bg-[#08141b]">
+      {/* Mobile Sidebar Header */}
+      <div className="lg:hidden bg-[#0d1f29] border-b border-gray-700 px-4 py-3 flex items-center justify-between">
+        <div className="flex items-center gap-3">
+          <FaUserShield size={28} className="text-cyan-400" />
+          <h1 className="text-white text-xl font-bold">Admin</h1>
+        </div>
+        <button
+          type="button"
+          onClick={() => setSidebarOpen(!sidebarOpen)}
+          className="text-white hover:text-cyan-400 p-2"
+          aria-label="Toggle Admin Menu"
+        >
+          {sidebarOpen ? <X size={24} /> : <Menu size={24} />}
+        </button>
+      </div>
+
       {/* Sidebar */}
-      <div className="w-72 bg-[#0d1f29] flex flex-col justify-between shadow-xl">
+      <div className={`${sidebarOpen ? "flex" : "hidden"} lg:flex w-full lg:w-72 bg-[#0d1f29] flex-col justify-between shadow-xl shrink-0`}>
         <div>
-          <div className="p-8 border-b border-gray-700">
+          <div className="hidden lg:block p-8 border-b border-gray-700">
             <div className="flex items-center gap-3">
               <FaUserShield size={35} className="text-cyan-400" />
 
@@ -78,7 +101,7 @@ function AdminDashboard() {
 
           <div className="p-5 space-y-4">
             <button
-              onClick={() => setActiveTab("users")}
+              onClick={() => selectTab("users")}
               className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg transition ${
                 activeTab === "users"
                   ? "bg-cyan-500 text-black font-bold"
@@ -90,7 +113,7 @@ function AdminDashboard() {
             </button>
 
             <button
-              onClick={() => setActiveTab("events")}
+              onClick={() => selectTab("events")}
               className={`w-full flex items-center gap-3 px-4 py-3 rounded-lg transition ${
                 activeTab === "events"
                   ? "bg-cyan-500 text-black font-bold"
@@ -115,15 +138,15 @@ function AdminDashboard() {
       </div>
 
       {/* Right Content */}
-      <div className="flex-1 p-8">
-        <h1 className="text-white text-4xl font-bold mb-8">Admin Dashboard</h1>
+      <div className="flex-1 min-w-0 p-4 sm:p-6 lg:p-8">
+        <h1 className="text-white text-2xl sm:text-4xl font-bold mb-6 sm:mb-8">Admin Dashboard</h1>
 
         {/* Stats */}
-        <div className="grid md:grid-cols-2 gap-6 mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
           <div className="bg-[#0d1f29] p-6 rounded-xl">
             <h2 className="text-gray-400">Total Users</h2>
 
-            <h1 className="text-5xl font-bold text-cyan-400 mt-2">
+            <h1 className="text-4xl sm:text-5xl font-bold text-cyan-400 mt-2">
               {stats.totalUsers}
             </h1>
           </div>
@@ -131,7 +154,7 @@ function AdminDashboard() {
           <div className="bg-[#0d1f29] p-6 rounded-xl">
             <h2 className="text-gray-400">Total Bookings</h2>
 
-            <h1 className="text-5xl font-bold text-cyan-400 mt-2">
+            <h1 className="text-4xl sm:text-5xl font-bold text-cyan-400 mt-2">
               {stats.totalBookings}
             </h1>
           </div>
@@ -139,16 +162,16 @@ function AdminDashboard() {
 
         {/* USERS */}
         {activeTab === "users" && (
-          <div className="bg-[#0d1f29] rounded-xl p-6 overflow-x-auto">
-            <h2 className="text-white text-2xl mb-6">Manage Users</h2>
+          <div className="bg-[#0d1f29] rounded-xl p-4 sm:p-6 overflow-x-auto">
+            <h2 className="text-white text-xl sm:text-2xl mb-6">Manage Users</h2>
 
-            <table className="w-full text-white">
+            <table className="w-full min-w-[500px] text-white">
               <thead>
                 <tr className="border-b border-gray-700">
-                  <th className="py-3">Name</th>
-                  <th>Email</th>
-                  <th>Phone</th>
-                  <th>Action</th>
+                  <th className="py-3 px-3">Name</th>
+                  <th className="px-3">Email</th>
+                  <th className="px-3">Phone</th>
+                  <th className="px-3">Action</th>
                 </tr>
               </thead>
 
@@ -158,11 +181,11 @@ function AdminDashboard() {
                     key={user.id}
                     className="text-center border-b border-gray-800"
                   >
-                    <td className="py-4">{user.name}</td>
-                    <td>{user.email}</td>
-                    <td>{user.phone}</td>
+                    <td className="py-4 px-3">{user.name}</td>
+                    <td className="px-3">{user.email}</td>
+                    <td className="px-3">{user.phone}</td>
 
-                    <td>
+                    <td className="px-3">
                       <button
                         onClick={() => deleteUser(user.id)}
                         className="bg-red-600 px-4 py-2 rounded"
@@ -179,18 +202,18 @@ function AdminDashboard() {
 
         {/* EVENTS */}
         {activeTab === "events" && (
-          <div className="bg-[#0d1f29] rounded-xl p-6 overflow-x-auto">
-            <h2 className="text-white text-2xl mb-6">Manage Events</h2>
+          <div className="bg-[#0d1f29] rounded-xl p-4 sm:p-6 overflow-x-auto">
+            <h2 className="text-white text-xl sm:text-2xl mb-6">Manage Events</h2>
 
-            <table className="w-full text-white">
+            <table className="w-full min-w-[640px] text-white">
               <thead>
                 <tr className="border-b border-gray-700">
-                  <th>Name</th>
-                  <th>Email</th>
-                  <th>Event</th>
-                  <th>Date</th>
-                  <th>Guests</th>
-                  <th>Action</th>
+                  <th className="py-3 px-3">Name</th>
+                  <th className="px-3">Email</th>
+                  <th className="px-3">Event</th>
+                  <th className="px-3">Date</th>
+                  <th className="px-3">Guests</th>
+                  <th className="px-3">Action</th>
                 </tr>
               </thead>
 
@@ -200,13 +223,13 @@ function AdminDashboard() {
                     key={event.id}
                     className="text-center border-b border-gray-800"
                   >
-                    <td className="py-4">{event.name}</td>
-                    <td>{event.email}</td>
-                    <td>{event.eventType}</td>
-                    <td>{event.date}</td>
-                    <td>{event.guests}</td>
+                    <td className="py-4 px-3">{event.name}</td>
+                    <td className="px-3">{event.email}</td>
+                    <td className="px-3">{event.eventType}</td>
+                    <td className="px-3">{event.date}</td>
+                    <td className="px-3">{event.guests}</td>
 
-                    <td>
+                    <td className="px-3">
                       <button
                         onClick={() => deleteBooking(event.id)}
                         className="bg-red-600 px-4 py-2 rounded"

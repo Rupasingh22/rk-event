@@ -1,11 +1,16 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+html,
 body {
   background-color: #001d3d;
   color: white;
   font-family: 'Arial', sans-serif;
   margin: 0;
+  overflow-x: hidden;
+}
+
+body {
   padding-top: 64px; 
 }
 

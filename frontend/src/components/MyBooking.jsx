@@ -1,7 +1,7 @@
 function MyBooking() {
   return (
     <div>
-      <h1 className="text-4xl font-bold text-white">
+      <h1 className="text-2xl sm:text-4xl font-bold text-white">
         My Booking
       </h1>
 

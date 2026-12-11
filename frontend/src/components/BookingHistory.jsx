@@ -1,12 +1,12 @@
 function BookingHistory() {
   return (
     <div>
-      <h1 className="text-4xl font-bold text-white">
+      <h1 className="text-2xl sm:text-4xl font-bold text-white">
         Booking History
       </h1>
 
-      <div className="mt-8 bg-[#0d1f29] rounded-3xl p-6">
-        <table className="w-full text-white">
+      <div className="mt-8 bg-[#0d1f29] rounded-3xl p-4 sm:p-6 overflow-x-auto">
+        <table className="w-full min-w-[400px] text-white">
           <thead>
             <tr className="border-b border-cyan-900">
               <th className="p-4 text-left">Event</th>
